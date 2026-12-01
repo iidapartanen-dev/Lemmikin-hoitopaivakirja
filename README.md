@@ -1,8 +1,6 @@
 # Lemmikinhoito päiväkirja
 
-Nykyinen konsolisovellus
-
-<image-card alt="Aloitus" src="screenshots/aloitus.png" ></image-card>
+C# totetutettu konsolisovellus lemmikin hoidon seurantaan. joka muutetaan lopulta graafiseksi käyttöliittymäksi
 
 Työn alla:
 -Valikko ja perustoiminnot
@@ -21,3 +19,7 @@ Graafinen käyttöliittymä:
 -Selkeä päiväkirjanäkymä
 -Lemmikin tiedot ja ruokailut
 -Lenkkien ja huomioiden kirjaaminen
+
+# Kuvakaappaukset
+![Aloitus](screenshots/aloitus.png)
+![Yhteenveto](screenshots/yhteenveto.png)
